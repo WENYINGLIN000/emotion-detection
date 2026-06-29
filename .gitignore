@@ -1,0 +1,62 @@
+# ==========================================
+# 项目全局 .gitignore
+# ==========================================
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# --- 编译输出 ---
+target/
+dist/
+*.class
+*.jar
+*.war
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+.eggs/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- 大文件/二进制（不追踪） ---
+*.7z
+ffmpeg-7.1-full_build.7z
+
+# --- 运行输出（不追踪） ---
+Detection_flask/runs/
+Detection_springboot/files/
+temp/
+*.mp4
+*.avi
+
+# --- 测试图片/视频（不追踪） ---
+图片测试/
+图片测试 - 副本/
+视频测试/
+img/
+
+# --- 环境变量（含敏感信息） ---
+.env.local
+.env.*.local
+
+# --- 日志 ---
+*.log
+logs/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
